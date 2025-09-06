@@ -1,0 +1,13 @@
+finish office work:
+  - raise orareview 
+  - raise request with daniel
+  - check if timeout value can be increased in case of checks which are timing out
+
+
+read more about semaphores, locks, condition, barrier.
+  - how to implement barrier with semaphore.
+  - difference between a semaphore and a barrier.
+  - implement a scheduler which wil alternately print "A" and "B", the scheduler can either pickup
+    "A" or "B" at the start and then alternate.
+
+

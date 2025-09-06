@@ -1,0 +1,12 @@
+read theory on concurrency:
+  1.  https://github.com/Devinterview-io/concurrency-interview-questions/tree/main
+  2.  https://blog.qqrs.us/blog/2016/05/01/which-python-operations-are-atomic/
+  3.  contention/starvation/deadlock
+  4.  how to prevent contention/starvation/deadlock/livelock 
+
+multithreaded lru cache
+multithreaded stack, queue, linkedlist
+multithreaded map/dict
+web-crawler
+task scheduler
+reader writer problem
